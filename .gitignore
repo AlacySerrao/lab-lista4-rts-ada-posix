@@ -1,0 +1,12 @@
+*.o
+*.ali
+b~*.adb
+b~*.ads
+item_a
+item_b
+item_c
+seq_controller
+conc_controller
+bike_computer
+*~
+*.swp

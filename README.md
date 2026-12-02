@@ -5,8 +5,8 @@ Repositório de implementações práticas da **Lista 4** da disciplina de **Sis
 ## Contexto e Especificação
 
 - **Instituição / Disciplina:** PPGEE / UFAM — Sistemas de Tempo Real
-- **Autor:** Alacy Serrão
-- **Especificação da atividade (PDF):** [`Docs/lista-04-sistemas-tempo-real.pdf`](Docs/lista-04-sistemas-tempo-real.pdf) *(coloque o PDF da lista dentro da pasta `Docs/` com este nome para manter a referência direta ao enunciado).*
+- **Autor:** M.Sc. Alacy Serrão
+- **Especificação da atividade (PDF):** [`Docs/lista-04-sistemas-tempo-real.pdf`](Docs/lista-04-sistemas-tempo-real.pdf)
 
 ---
 

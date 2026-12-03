@@ -8,4 +8,4 @@ Implementação em **C com API POSIX (`pthreads`)** para a disciplina **PGENE503
 
     gcc -Wall -Wextra -pthread bike_computer.c -o bike_computer && ./bike_computer
 
-![Compilação e execução da Questão 4](prints/bike_computer.png)
+![Compilação e execução da Questão 4](prints/bike_computer.png)     
